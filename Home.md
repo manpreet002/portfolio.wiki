@@ -6,7 +6,7 @@ Follow the links on this website to know more aboit my projects.
 
 ### Projects
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+[Project 1](https://github.com/manpreet002/portfolio/wiki/Project-1)
 
 
 ### About me
